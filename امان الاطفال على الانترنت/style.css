@@ -1,0 +1,104 @@
+body {
+  font-family: 'Arial', sans-serif;
+  margin:0;
+  background: linear-gradient(to bottom, #ffe2e2, #fff0b3);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-height:100vh;
+  flex-direction:column;
+  text-align:center;
+}
+
+h1 {
+  color:#ff4d6d;
+  font-size:2rem;
+  margin-bottom:20px;
+  text-align:center;
+}
+
+.screen {
+  display:none;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+  padding:20px;
+  width:90%;
+  max-width:500px;
+  background-color: rgba(255,255,255,0.95);
+  border-radius:20px;
+  box-shadow:0 10px 20px rgba(0,0,0,0.2);
+  animation: fadeIn 0.5s;
+}
+
+.screen.active {
+  display:flex;
+}
+
+button {
+  padding:15px 25px;
+  font-size:1.2rem;
+  margin:5px;
+  border:none;
+  border-radius:15px;
+  cursor:pointer;
+  font-weight:bold;
+  box-shadow:0 5px 10px rgba(0,0,0,0.2);
+  transition: transform 0.2s;
+  color:black;
+}
+
+/* √·Ê«‰ «·√“—«— «·—∆Ì”Ì… */
+#privacyBtn { background-color:#ff6b81; color:white; }
+#passwordBtn { background-color:#6bc1ff; color:white; }
+#quizBtn { background-color:#9b5de5; color:white; } /* «·»‰›”ÃÌ */
+#learnedBtn { background-color:#ffd60a; color:black; } /* «·√’›— */
+
+/* √·Ê«‰ «·√“—«— «·œ«Œ·Ì… */
+#nextPrivacyBtn { background-color:#ffadad; }
+#backMainPrivacy, #backMainPassword, #backMainQuiz, #backMainLearned { background-color:#ffd6a5; }
+#checkPasswordBtn { background-color:#9bf6ff; }
+.quiz-question button { background-color:#c085f5; color:white; } /* «·»‰›”ÃÌ */
+.learnedScreen button { background-color:#ffd60a; color:black; } /* «·√’›— */
+
+button:hover { transform: scale(1.05); }
+
+ul {
+  margin: 0 0 20px 0;
+  padding-right: 20px;
+  list-style-position: inside;
+  list-style-type: disc;
+  direction: rtl;   /* «·‰ﬁ«ÿ ⁄·Ï «·Ì„Ì‰ */
+  text-align: center; /* «·‰’ ›Ì «·Ê”ÿ */
+}
+
+ul li {
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.image-placeholder {
+  width:150px;
+  height:150px;
+  border-radius:50%;
+  margin-bottom:15px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:2rem;
+  color:#333;
+  background-size:cover;
+  background-position:center;
+  animation: bounce 1s infinite alternate;
+}
+
+@keyframes bounce { 0%{transform:translateY(0);} 100%{transform:translateY(-15px);} }
+@keyframes fadeIn { from{opacity:0;transform:translateY(20px);} to{opacity:1;transform:translateY(0);} }
+
+.quiz-options button { display:block; width:100%; margin:5px 0; }
+
+.correct { background-color:#6bff95 !important; }
+.wrong { background-color:#ff6b81 !important; }
+
+input[type=text] { width:80%; padding:10px; font-size:1rem; margin-bottom:10px; border-radius:10px; border:1px solid #ccc; }

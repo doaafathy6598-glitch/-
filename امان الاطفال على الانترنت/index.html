@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>├у╟ф ╟с├╪▌╟с ┌сь ╟с┼ф╩╤ф╩</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>├у╟ф ╟с├╪▌╟с ┌сь ╟с┼ф╩╤ф╩</h1>
+
+<!-- ╘╟╘╔ ╤╞э╙э╔ -->
+<div class="screen active" id="mainScreen">
+  <button id="privacyBtn">╩┌су ╟с╬╒ц╒э╔</button>
+  <button id="passwordBtn">╟╬╩╚╟╤ ▀су╔ ╟с╙╤</button>
+  <button id="quizBtn">▀цэ╥ ╟с├у╟ф</button>
+  <button id="learnedBtn">у╟╨╟ ╩┌су╩</button>
+</div>
+
+<!-- ╧╤╙ ╟с╬╒ц╒э╔ -->
+<div class="screen" id="privacyScreen">
+  <div class="image-placeholder" id="privacyImage"></div>
+  <h2 id="privacyTitle"></h2>
+  <ul id="privacyList"></ul>
+  <button id="nextPrivacyBtn">╟с╩╟сэ ?</button>
+  <button id="backMainPrivacy">╟с┌ц╧╔ сс╚╧╟э╔ ??</button>
+</div>
+
+<!-- ╟╬╩╚╟╤ ▀су╔ ╟с╙╤ -->
+<div class="screen" id="passwordScreen">
+  <div class="image-placeholder" id="passwordImage"></div>
+  <h2>╟╬╩╚╟╤ ▀су╔ ╟с╙╤</h2>
+  <p id="passwordText"></p>
+  <input type="text" id="userPassword" placeholder="╟▀╩╚ ▀су╔ ╟с╙╤ хф╟">
+  <button id="checkPasswordBtn">╩═▐▐ ▀су╔ ╟с╙╤</button>
+  <p id="passwordResult"></p>
+  <button id="backMainPassword">╟с┌ц╧╔ сс╚╧╟э╔ ??</button>
+</div>
+
+<!-- ▀цэ╥ ╟с├у╟ф -->
+<div class="screen" id="quizScreen">
+  <div class="image-placeholder" id="quizImage"></div>
+  <h2>▀цэ╥ ╟с├у╟ф</h2>
+  <div id="quizContainer"></div>
+  <button id="backMainQuiz">╟с┌ц╧╔ сс╚╧╟э╔ ??</button>
+</div>
+
+<!-- у╟╨╟ ╩┌су╩ -->
+<div class="screen" id="learnedScreen">
+  <div class="image-placeholder" id="learnedImage"></div>
+  <h2>у╟╨╟ ╩┌су╩</h2>
+  <div id="learnedContainer"></div>
+  <button id="backMainLearned">╟с┌ц╧╔ сс╚╧╟э╔ ??</button>
+</div>
+
+<!-- ╟с├╒ц╟╩ -->
+<audio id="clickSound" src="https://www.soundjay.com/buttons/sounds/button-3.mp3"></audio>
+<audio id="correctSound" src="https://www.soundjay.com/buttons/sounds/applause-8.mp3"></audio>
+<audio id="wrongSound" src="https://www.soundjay.com/buttons/sounds/button-16.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
